@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Pay | Investimentos</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Catamaran:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="src/CSS/main.css">
+</head>
+
+<body>
+    <header class="navbar navbar-expand-lg sticky-top shadow-sm" id="cabecalho">
+        <div class="container">
+            <h1 class="navbar-brand m-0 fs-3 fw-bold">
+                <i class="fa-solid fa-wallet me-2"></i>
+                E-PAY
+            </h1>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menu-navegacao">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="menu-navegacao">
+                <form class="d-flex my-2 my-lg-0 me-lg-3" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Buscar..." aria-label="Search" />
+                    <button class="btn btn-outline-light" type="submit">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </form>
+                <ul class="navbar-nav">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle btn btn-custom px-3" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Minha Conta
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end shadow border-0">
+                            <li>
+                                <a href="#" class="dropdown-item d-flex justify-content-between align-items-center">
+                                    Acessar
+                                    <i class="fa-solid fa-arrow-right-to-bracket ms-2"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li>
+                                <a href="#" class="dropdown-item d-flex justify-content-between align-items-center">
+                                    Cadastrar
+                                    <i class="fa-solid fa-user-plus ms-2"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <section class="p-0">
+        <div class="card text-bg-dark border-0 rounded-0">
+            <img src="./src/assets/image_1.jpg"
+                class="card-img opacity-75" alt="Investimento em Cripto" style="max-height: 500px; object-fit: cover;">
+            <div class="card-img-overlay d-flex align-items-end justify-content-center pb-5">
+                <div class="text-center text-shadow">
+                    <h2 class="display-4 fw-bold">Investimento em Criptomoedas</h2>
+                    <p class="lead">O futuro do seu dinheiro começa agora.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="informacoes py-5 bg-light text-dark">
+        <div class="container">
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8 text-center">
+                    <h3 class="fw-bold mb-3">Análise de Perfil de Investidor</h3>
+                    <p class="text-muted">
+                        Muitas pessoas não sabem como investir. Nossa IA ajuda você a descobrir exatamente onde aplicar
+                        seu dinheiro com segurança.
+                    </p>
+                    <button class="btn btn-brand btn-lg mt-3 shadow-sm">
+                        Descobrir meu Perfil <i class="fa-solid fa-money-bill-trend-up ms-2"></i>
+                    </button>
+                </div>
+            </div>
+            <hr class="mb-5 text-secondary">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm hover-card text-center p-4">
+                        <div class="card-body">
+                            <a href="#" class="text-decoration-none">
+                                <div class="icon-box mb-3 text-success">
+                                    <i class="fas fa-map-marker-alt fa-3x"></i>
+                                </div>
+                                <h4 class="card-title fw-bold">Localização</h4>
+                                <p class="card-text text-muted">
+                                    Encontre as melhores oportunidades de investimento imobiliário na sua região.
+                                </p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm hover-card text-center p-4">
+                        <div class="card-body">
+                            <a href="#" class="text-decoration-none">
+                                <div class="icon-box mb-3 text-success">
+                                    <i class="fas fa-gift fa-3x"></i>
+                                </div>
+                                <h4 class="card-title fw-bold">Pacotes e Ofertas</h4>
+                                <p class="card-text text-muted">
+                                    Benefícios exclusivos para novos investidores com taxas reduzidas.
+                                </p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm hover-card text-center p-4">
+                        <div class="card-body">
+                            <a href="#" class="text-decoration-none">
+                                <div class="icon-box mb-3 text-success">
+                                    <i class="fas fa-home fa-3x"></i>
+                                </div>
+                                <h4 class="card-title fw-bold">Home Broker</h4>
+                                <p class="card-text text-muted">
+                                    Acompanhe seus ativos em tempo real com nossa plataforma integrada.
+                                </p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-white py-5">
+        <div class="container text-center">
+            <ul class="list-inline mb-4">
+                <li class="list-inline-item"><a href="#" class="text-white fs-2 mx-2"><i
+                            class="fab fa-facebook-square"></i></a></li>
+                <li class="list-inline-item"><a href="#" class="text-white fs-2 mx-2"><i
+                            class="fab fa-twitter-square"></i></a></li>
+                <li class="list-inline-item"><a href="#" class="text-white fs-2 mx-2"><i
+                            class="fab fa-instagram-square"></i></a></li>
+                <li class="list-inline-item"><a href="#" class="text-white fs-2 mx-2"><i
+                            class="fab fa-pinterest-square"></i></a></li>
+            </ul>
+            <p class="mb-0 opacity-75">
+                &copy; 2025 E-Pay - Todos os direitos reservados
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
